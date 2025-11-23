@@ -1,0 +1,19 @@
+{
+  "name": "tiktok-api-proxy",
+  "version": "1.0.0",
+  "description": "Backend proxy para TikTok API",
+  "main": "tiktok-proxy-example.js",
+  "scripts": {
+    "start": "node tiktok-proxy-example.js",
+    "dev": "nodemon tiktok-proxy-example.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.7.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
+
